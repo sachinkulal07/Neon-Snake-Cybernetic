@@ -1,0 +1,6 @@
+{
+  "name": "Aether Serpent",
+  "description": "Aether Serpent 3D // GEN-4: 360-degree free-steering cybernetic WebGL arcade game with three arena modes, articulated 3D serpent, procedural Web Audio, and customizable graphics & themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
